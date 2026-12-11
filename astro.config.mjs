@@ -14,11 +14,15 @@ export default defineConfig({
   site: 'https://detaalbaas.nl',
   trailingSlash: 'ignore',
   i18n: {
-    defaultLocale: 'nl',
-    locales: ['nl', 'en'],
+    defaultLocale: 'en',
+    locales: ['en', 'nl'],
     routing: {
-      prefixDefaultLocale: false, // NL at "/", EN at "/en/"
+      prefixDefaultLocale: false, // EN at "/", NL at "/nl/"
     },
+  },
+  // The English site used to live at /en/ — keep old links working.
+  redirects: {
+    '/en': '/',
   },
   integrations: [tailwind({ applyBaseStyles: false })],
 });

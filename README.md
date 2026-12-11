@@ -5,8 +5,8 @@ training in Amsterdam. Built with [Astro](https://astro.build), styled with the
 [shadcn/ui](https://ui.shadcn.com) design system (Tailwind tokens), edited with
 [Decap CMS](https://decapcms.org), and hosted free on **GitHub Pages**.
 
-- Dutch site: `/`
-- English site: `/en/`
+- English site: `/` (default)
+- Dutch site: `/nl/`
 - Content editor: `/admin/`
 
 ---

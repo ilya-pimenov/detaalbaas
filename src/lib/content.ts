@@ -117,7 +117,7 @@ export function formatDate(iso: string, lang: Lang): string {
 // URL helper that respects astro's configured base path.
 export function localizedHome(lang: Lang): string {
   const base = import.meta.env.BASE_URL.replace(/\/$/, '');
-  return lang === 'en' ? `${base}/en/` : `${base}/`;
+  return lang === 'nl' ? `${base}/nl/` : `${base}/`;
 }
 
 // Prefixes a root-absolute asset path (e.g. "/media/x.jpg") with astro's
